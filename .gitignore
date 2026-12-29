@@ -1,0 +1,9 @@
+#pliki+binarka
+*.o
+*.d
+sysmon
+build/
+
+#uzywam vscode na macu
+.DS_Store
+.vscode/
